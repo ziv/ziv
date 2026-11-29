@@ -1,19 +1,15 @@
     Coding is the same as writing poetry. The proper use of words is so meaningful.
 
-#### Studio
+#### Bricks Studio
 
-[Bricks editor support LDraw format](https://ldrawjs.github.io/ldrawjs/)
+[Bricks editor with LDraw support](https://ldrawjs.github.io/ldrawjs/)
 
-#### CHO
+#### CHO (chō, ChoJS)
 
 The only cross-platform, cross-runtime, decorator-based framework for building modular applications in TypeScript.
 
-- https://chojs.io/
-- https://github.com/cho-js/cho
-
-#### OpenTiles
-
-https://github.com/opentiles
+- [chojs.io](https://chojs.io/)
+- [github.com/cho-js/cho](https://github.com/cho-js/cho)
 
 #### Tiles - 3D Geospatial Engines 🌎 
 
