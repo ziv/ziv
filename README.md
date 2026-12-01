@@ -4,7 +4,7 @@
 
 [Bricks editor with LDraw support](https://ldrawjs.github.io/ldrawjs/)
 
-#### CHO (chō, ChoJS)
+#### chō (CHO/ChoJS)
 
 The only cross-platform, cross-runtime, decorator-based framework for building modular applications in TypeScript.
 
